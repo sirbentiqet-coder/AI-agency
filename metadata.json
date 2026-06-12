@@ -1,0 +1,6 @@
+{
+  "name": "GrowthStream Digital",
+  "description": "An interactive digital marketing workspace for generating social copy, marketing strategies, campaign briefs, and content schedules.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
